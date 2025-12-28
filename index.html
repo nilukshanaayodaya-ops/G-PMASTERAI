@@ -1721,21 +1721,23 @@ Peaks: ${vData.peaks}
 Price Map: ${vData.priceMap}
 User Notes: "${notes}"
 
-[STRATEGY DATABASE]
-1. **H&S Divergence Strategy**: 
-   - Needs: 3 peaks (H&S), Divergence, Trend Align, SOS Retest.
-   - Entry: Neckline Break & Retest.
-2. **Normal Divergence Strategy**: 
-   - Needs: Divergence, Trend Align, AOI Break/Retest, SOS.
-   - Entry: SOS Retest Candle.
-3. **Main Setup Strategy**: 
-   - Needs: NO Divergence, Trend Align, Major AOI, 3-Candle Rule, SOS.
-   - Entry: SOS Retest.
+[STRATEGY DATABASE - USER SETUPS]
+1. **H&S Divergence Strategy (Head and Shoulders)**:
+   - Technical Items: RSI Divergence, Check Daily & 4h Trend Alignment, H&S Pattern Confirmation, Neckline Break & Retest, 1h or 4h SOS (Sign of Strength).
+   - Entry Trigger: Neckline Break & Retest.
+
+2. **Normal Divergence Strategy**:
+   - Technical Items: RSI Divergence, Check Trend Alignment, AOI Break & Retest (Area of Interest), Structure Validation, Sign of Strength (SOS).
+   - Entry Trigger: AOI Break & Retest + SOS.
+
+3. **Main Setup Strategy**:
+   - Technical Items: TF Trend Alignment (Timeframe Trend), No Divergence, Identify Major AOI, AOI Break & Retest, 2nd AOI Validation, 1h Structure (3 Candle Rule), 1h SOS Confirmation, SOS Retest.
+   - Entry Trigger: SOS Retest.
 
 [TASK]
-1. Compare the Vision Data + Notes against these 3 strategies.
+1. Compare the Vision Data + Notes against these 3 specific strategies.
 2. Determine which strategy has the highest probability match.
-3. Provide a clear Verdict.
+3. Provide a clear Verdict and the specific Entry Trigger.
 
 OUTPUT HTML ONLY:
 <div class="result-header">
@@ -1746,12 +1748,12 @@ OUTPUT HTML ONLY:
 <div class="analysis-grid">
     <div class="analysis-box">
         <div class="box-title">WHY IT MATCHES</div>
-        <div class="check-item"><i class="fa-solid fa-check-circle check-icon-good"></i> {Reason 1 based on vision data}</div>
+        <div class="check-item"><i class="fa-solid fa-check-circle check-icon-good"></i> {Reason 1}</div>
         <div class="check-item"><i class="fa-solid fa-check-circle check-icon-good"></i> {Reason 2}</div>
     </div>
     <div class="analysis-box">
         <div class="box-title">ENTRY TRIGGER</div>
-        <div class="check-item" style="color:var(--neon-blue);">{Specific Entry Advice e.g. "Wait for Neckline Retest"}</div>
+        <div class="check-item" style="color:var(--neon-blue);">{Specific Entry Advice based on the matched setup}</div>
     </div>
 </div>
 
